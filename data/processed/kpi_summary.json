@@ -1,0 +1,10 @@
+{
+  "total_revenue": 1454228.0443,
+  "total_orders": 7731,
+  "total_customers": 1188,
+  "aov": 188.10348522830165,
+  "repurchase_rate": 0.9545454545454546,
+  "churn_rate": 0.3055555555555556,
+  "high_value_customers": 237,
+  "churn_risk_customers": 363
+}
